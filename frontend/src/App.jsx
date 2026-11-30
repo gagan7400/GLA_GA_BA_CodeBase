@@ -2,16 +2,19 @@ import Home from "./components/Home.jsx";
 import About from "./components/About.jsx";
 import "./App.css";
 import Form from "./components/Form.jsx";
+import Navbar from "./components/Navbar.jsx";
 function App() {
   return (
-    <div className="App">
-      <Form/>
-      <Home></Home>
-    </div>
+    <>
+      <Navbar />
+      <Home />
+      <About />
+      <Form />
+    </>
   )
 }
 export default App;
-
+//npm install react-router-dom 
 
 
 // import {Home} from "./components/Home.jsx";//named import

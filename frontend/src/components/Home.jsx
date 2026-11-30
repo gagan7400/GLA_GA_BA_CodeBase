@@ -5,14 +5,14 @@ let data = [
 ]
 function Home() {
     return (
-        <>
+        <div className="home">
             <div className="cards">
                 {data.map((v, i) => {
                     return <ProductCard key={i} img={v.img} name={v.name} brand={v.brand} />
                 })
                 }
             </div>
-        </>
+        </div>
     )
 }
 export default Home;
