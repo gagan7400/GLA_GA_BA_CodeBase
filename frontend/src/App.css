@@ -1,0 +1,22 @@
+.App {
+    margin: 10px auto;
+    width: fit-content;
+    border: "solid";
+    border-radius: "20px";
+    padding: "20px"
+}
+
+.product_card {
+    width: fit-content;
+    height: fit-content;
+    padding: 20px;
+    border: solid;
+    border-radius: 10px;
+    margin: 10px;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
